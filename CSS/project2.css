@@ -1,0 +1,101 @@
+.med-container{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.med-intro{
+    display: flex;
+    padding: 20px;
+    width: 1400px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 48px;
+    border-radius: 12px;
+    border: 1px solid var(--Glass-Stroke, rgba(255, 231, 231, 0.46));
+    background: linear-gradient(131deg, rgba(0, 0, 0, 0.50) 12.76%, rgba(0, 0, 0, 0.15) 63.51%, rgba(0, 0, 0, 0.30) 75.88%);
+    /* Glass */
+    box-shadow: 0 32px 40px 10px rgba(5, 5, 46, 0.25);
+    backdrop-filter: blur(25px);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.block-container{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.block{
+    display: flex;
+    padding: 20px;
+    width: 1400px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 48px;
+    border-radius: 12px;
+    border: 1px solid var(--Glass-Stroke, rgba(255, 231, 231, 0.46));
+    background: linear-gradient(131deg, rgba(0, 0, 0, 0.50) 12.76%, rgba(0, 0, 0, 0.15) 63.51%, rgba(0, 0, 0, 0.30) 75.88%);
+    /* Glass */
+    box-shadow: 0 32px 40px 10px rgba(5, 5, 46, 0.25);
+    backdrop-filter: blur(25px);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.conclusion-container{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.conclusion{
+    display: flex;
+    padding: 20px;
+    width: 1400px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 48px;
+    border-radius: 12px;
+    border: 1px solid var(--Glass-Stroke, rgba(255, 231, 231, 0.46));
+    background: linear-gradient(131deg, rgba(0, 0, 0, 0.50) 12.76%, rgba(0, 0, 0, 0.15) 63.51%, rgba(0, 0, 0, 0.30) 75.88%);
+    /* Glass */
+    box-shadow: 0 32px 40px 10px rgba(5, 5, 46, 0.25);
+    backdrop-filter: blur(25px);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.med-images{
+    display: flex;
+    align-items: center;
+    margin-top: 200px;
+    margin-bottom: 200px;
+}
+
+.med-images img{
+    width: 100%;
+}
+#img1{
+height: 600px;
+}
+#img2{
+    height: 400px;
+}
+
+.workflow-images{
+    display: flex;
+    gap: 140px;
+}
+
+.workflow-images img{
+    height: 300px;
+    width: 100%;
+}

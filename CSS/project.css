@@ -1,0 +1,505 @@
+
+.project-head{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+.project-head h1{
+    color: #FFF;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 72px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    margin-bottom: 158px;
+}
+
+.project-head img{
+    margin-top: 70px;
+}
+
+.intro{
+    display: flex;
+    width: 95%;
+    max-width: 1300px;
+    padding: 20px 0;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+    border-radius: 12px;
+    border: 1px solid var(--Glass-Stroke, rgba(255, 231, 231, 0.46));
+    background: var(--Dark-Glass, linear-gradient(131deg, rgba(0, 0, 0, 0.50) 12.76%, rgba(0, 0, 0, 0.15) 78.74%));
+
+    /* Glass */
+    box-shadow: 0 32px 40px 10px rgba(5, 5, 46, 0.25);
+    backdrop-filter: blur(25px);
+    text-align: center;
+    
+    }
+
+.intro h1{
+    color: #FFF;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 54px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.intro-text{
+    width: 95%;
+    max-width: 1100px;
+   
+}
+.intro-text p{
+    color: #FFF;
+    font-family: Inter;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 160%; /* 32px */
+    margin-bottom: 20px;
+}
+
+.intro-logos{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    gap: 220px;
+                flex:1 0 auto; 
+            flex-wrap: wrap;
+}
+
+.overview{
+    width: 95%;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 45px;
+}
+
+.overview p ,ul{
+    color: #FFF;
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.overview h1{
+    color: #FFF;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    margin-top: 48px;
+}
+
+.overview-icon ul{
+    text-align: left;
+}
+
+.overview li{
+    margin-bottom: 25px;
+    max-width: 390px;
+}
+
+.overview-icon{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+.overview-logos{
+     display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+      flex:1 0 auto; 
+            flex-wrap: wrap;
+}
+
+.solar-content{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 0;
+}
+ .trapezoid-frame {
+      display: flex;
+      gap: 0px; /* space between trapezoids */
+      margin-bottom: 120px;
+    }
+
+    .trapezoid-l {
+      width: 700px;
+      height: 500px;
+      clip-path: polygon(0% 0, 100% 0, 70% 100%, 0% 100%);
+      margin-right: -150px;
+      background-image: url('/Assets/Rectangle\ 1.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      border: 0;
+      border-top-left-radius: 12px;
+        border-bottom-left-radius: 12px;
+
+    }
+
+    .trapezoid-r{
+       width: 700px;
+        height: 500px;
+        clip-path: polygon(30% 0, 100% 0, 100% 100%, 0% 100%);
+         background-image: url('/Assets/Rectangle\ 4.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      border: 0;
+      border-top-right-radius: 12px;
+      border-bottom-right-radius: 12px;
+    }
+
+    #left{
+          background-image: url('/Assets/Rectangle\ 2.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      border: 0;
+     
+    }
+    #right{
+        background-image: url('/Assets/Rectangle\ 3.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      border: 0;
+    
+    }
+
+.solar-content h1{
+color: #FFF;
+text-align: center;
+font-family: Poppins;
+font-size: 64px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+}
+.solar-content h2{
+color: #FFF;
+text-align: center;
+font-family: Poppins;
+font-size: 40px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+}
+
+.solar-content h3{
+color: #FFF;
+text-align: center;
+font-family: Inter;
+font-size: 32px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+}
+
+.solar-container{
+    display: flex;
+    padding: 20px;
+    width: 90%;
+    max-width: 1400px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 48px;
+    border-radius: 12px;
+    border: 1px solid var(--Glass-Stroke, rgba(255, 231, 231, 0.46));
+    background: linear-gradient(131deg, rgba(0, 0, 0, 0.50) 12.76%, rgba(0, 0, 0, 0.15) 63.51%, rgba(0, 0, 0, 0.30) 75.88%);
+    /* Glass */
+    box-shadow: 0 32px 40px 10px rgba(5, 5, 46, 0.25);
+    backdrop-filter: blur(25px);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.solar-container p{
+    color: #FFF;
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.solar-img, .overview-imgs{
+    display: flex;
+    gap: 0;
+}
+
+.solar-img img{
+    width: 600px;
+}
+
+.overview-imgs img{
+    width: 600px;
+}
+
+#solar{
+    height: 600px;
+    width: 100%;
+}
+
+.conclusion-container{
+    width: 100%;
+    display: flex;
+    justify-content: center;align-items: center;
+}
+
+.conclusion{
+    width: 95%;
+    max-width: 1400px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    gap: 48px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.conclusion h1{
+color: #FFF;
+text-align: center;
+font-family: Poppins;
+font-size: 64px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+}
+.conclusion h2{
+color: #FFF;
+text-align: center;
+font-family: Poppins;
+font-size: 40px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+}
+
+.conclusion h3{
+color: #FFF;
+text-align: center;
+font-family: Inter;
+font-size: 32px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+}
+
+.conclusion p ,ul{
+    color: #FFF;
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.conclusion ul{
+    text-align: left;
+}
+
+.conclusion li{
+    margin-bottom: 25px;
+    max-width: 390px;
+}
+
+.points{
+    display: flex;
+    align-items: center;
+}
+
+ 
+    @media screen and (max-width: 1260px) {
+        .trapezoid-l {
+        width: 500px;
+        height: 400px;
+        margin-right: -100px;
+
+    }
+        .trapezoid-r{
+        width: 500px;
+        height: 400px;
+        }
+    }
+    @media screen and (max-width: 1160px) {
+        .intro-logos{
+            gap: 100px;
+        }
+
+    }
+
+@media screen and (max-width: 900px) {
+  .trapezoid-frame {
+      display: flex;
+      flex-direction: column;
+      gap: 40px; /* space between trapezoids */
+    }
+
+    .trapezoid-l {
+      width: 700px;
+      height: 500px;
+      clip-path: polygon(0% 0, 100% 0, 100% 100%, 0% 100%);
+      margin-right: 0px;
+      border-top-left-radius: 0px;
+        border-bottom-left-radius: 0px;
+
+    }
+
+    .trapezoid-r{
+       width: 700px;
+        height: 500px;
+        clip-path: polygon(0% 0, 100% 0, 100% 100%, 0% 100%);
+       
+      border-top-right-radius: 0px;
+      border-bottom-right-radius: 0px;
+    }
+
+}
+
+@media screen and (max-width: 800px) {
+    .project-head h1{
+    font-size: 42px;
+    }
+    .project-head img{
+        width: 400px;
+        height: 400px;
+}
+.overview-icon{
+flex-direction: column;
+}
+.trapezoid-l {
+      width: 400px;
+      height: 300px;
+    }
+
+    .trapezoid-r{
+       width: 400px;
+        height: 300px;
+    }
+  .solar-content h1{
+font-size: 54px;
+font-weight: 600;
+}
+.solar-content h2{
+font-size: 32px;
+font-weight: 600;
+
+}
+
+.solar-content h3{
+font-size: 24px;
+font-weight: 600;
+}
+.points{
+    flex-direction: column;
+}
+.conclusion h1{
+font-size: 54px;
+}
+.conclusion h2{
+font-size: 30px;
+}
+
+.conclusion h3{
+font-size: 22px;
+}
+.conclusion p ,ul{
+    font-size: 14px;
+}
+#cycle{
+    width: 400px;
+}
+}
+
+@media screen and (max-width: 500px) {
+    .project-head h1{
+    font-size: 32px;
+    }
+    .project-head img{
+        width: 300px;
+        height: 300px;
+}
+    .intro h1{
+    font-size: 44px;
+    }
+    .intro-logos{
+     gap: 80px;
+    }
+    .trapezoid-l {
+      width: 320px;
+      height: 300px;
+    }
+
+    .trapezoid-r{
+       width: 320px;
+        height: 300px;
+    }
+  .solar-content h1{
+font-size: 48px;
+font-weight: 600;
+}
+.solar-content h2{
+font-size: 24px;
+font-weight: 600;
+
+}
+
+.solar-content h3{
+font-size: 18px;
+font-weight: 600;
+}
+.solar-container{
+    padding: 8px;
+}
+#solar{
+    display: none;
+    
+}
+.conclusion h1{
+font-size: 40px;
+}
+.conclusion h2{
+font-size: 30px;
+}
+
+.conclusion h3{
+font-size: 20px;
+}
+.conclusion p ,ul{
+    font-size: 14px;
+}
+#cycle{
+    width: 350px;
+}
+}
+

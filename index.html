@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/CSS/styles.css">
+    <link rel="stylesheet" href="/CSS/services.css">
+    <link rel="stylesheet" href="/CSS/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,30p;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,30p;1,800;1,900&display=swap" rel="stylesheet">
+    <title>Our Services</title>
+    </head>
+<body>
+     <section style="background-image: url('Assets/Rectangle\ 34656591.svg'); background-size: cover; ">
+        <nav>
+            <div class="logo">
+                <img src="Assets/Logo.svg" alt="Metmetric Logo">
+            </div>
+
+            <div class="menu-icon">
+                &#9776;
+            </div>
+            <div class="links">
+               <a href="#">Home</a>
+                <a href="#">About Us</a>
+                <a style="color: #00CCFF;" href="/index.html">Our Services</a>
+                <a href="#">Featured Projects</a>
+                <a href="#">Contact Us</a>
+            </div>
+        </nav>
+
+        <div class="services-container">
+            <h1>Transform your online presence with our innovative digital solutions.</h1>
+            <div class="services-paragraph">
+                <p>Explore our diverse range of services designed to elevate your brand, including web design, social media management, and SEO optimization. Each solution is tailored to meet your unique needs, ensuring you stand out in the digital landscape.</p>
+                <button>Contact Us Today</button>
+            </div>
+        </div>
+        
+    </section>
+
+    <section>
+        <div class="heading">
+            <h1>Our Services</h1>
+        </div>
+    </section>
+
+    <section>
+        <div class="services-cards">
+           <div style="background-image: url('Assets/Block 1.svg');" class="service-card1" onclick="toggleCard(this)">
+                <img src="Assets/kwh.svg" alt="">
+                <h3>Utility Specialists</h3>
+                <p>By implementing our smart technologies, businesses can monitor usage patterns and reduce waste, leading to cost savings and environmental benefits.</p>
+                <a href="utilities.html"><button>See More</button></a>
+            </div>
+            <div style="background-image: url('Assets/Block 2.svg');" class="service-card2" onclick="toggleCard(this)">
+                <img src="Assets/Group 133720.svg" alt="">
+                <h3>Systems Architects</h3>
+                <p>Creating dynamic software to ensure that the architecture aligns with business goals while considering scalability, security, and performance.</p>
+                <a href="system.html"><button>See More</button></a>
+            </div>
+            <div style="background-image: url('Assets/Block 3.svg');" class="service-card3" onclick="toggleCard(this)">
+                <img src="Assets/Code.svg" alt="">
+                <h3>Software Developers</h3>
+                <p>Comprehensive and adaptable integration services designed to elevate your business operations.</p>
+                <a href="software.html"><button>See More</button></a>
+            </div>
+        </div>
+    </section>
+
+     <section>
+        <div class="cta">
+            <h3>WORK WITH US</h3>
+            <h2>Enhance your business  today</h2>
+            <p>Find out how we could assist you in enhancing your business into the new technological era.</p>
+            <button class="cta-btn">
+                Contact Us
+            </button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="top">
+            <img src="Assets/Logo.svg" alt="Logo">
+            <!-- <div class="newsletter">
+                <h3>Subscribe</h3>
+                <div class="subscribe">
+                    <input type="email" placeholder="Enter your email">
+                    <button>Subscribe</button>
+                </div>
+                <p>By subscribing to our news letter you hereby agree to receive weekly insights and stories.</p>
+            </div> -->
+        </div>
+        <div class="middle">
+            <div class="contact-links">
+                <h3>Contact Us</h3>
+                <a href="">+1 234567890</a>
+                <a href="">info@metmetric.co.za</a>
+                <a href="">Address Line</a>
+                <div class="social-links">
+                    <a href=""><img src="Assets/Facebook.svg" alt="Facebook"></a>
+                    <a href=""><img src="Assets/X.svg" alt="X"></a>
+                    <a href=""><img src="Assets/Instagram.svg" alt="Instagram"></a>
+                    <a href=""><img src="Assets/Linkedin.svg" alt="LinkedIn"></a>
+                    <a href=""><img src="Assets/WhatsApp.svg" alt="WhatsApp"></a>
+                </div>
+            </div>
+            <div class="nav-links">
+                <h3>Additional Links</h3>
+                <a href="">About Us</a>
+                <a href="">Our Services</a>
+                <a href="">Featured Projects</a>
+                <a href="">Careers</a>
+            </div>
+
+        </div>
+        <div class="bottom">
+            <p>metmetric@2025</p>
+            <div class="policy">
+                <a href="">Terms of Use</a>
+                <p>|</p>
+                <a href="">Privacy Policy</a>
+            </div>
+        </div>
+        
+    </footer>
+<script>
+    function toggleCard(card) {
+    // Get all service cards
+    const allCards = document.querySelectorAll('.service-card1, .service-card2, .service-card3');
+    
+    // If the clicked card is already active, just toggle it off
+    if (card.classList.contains('active')) {
+        card.classList.remove('active');
+    } else {
+        // Remove active class from all cards
+        allCards.forEach(c => c.classList.remove('active'));
+        
+        // Add active class to the clicked card
+        card.classList.add('active');
+    }
+}
+</script>
+<script src="script.js"></script>
+</body>
+</html>
+
